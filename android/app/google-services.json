@@ -1,0 +1,184 @@
+
+{
+    "project_info": {
+      "project_number": "368976362820",
+      "firebase_url": "https://jumphi-default-rtdb.firebaseio.com",
+      "project_id": "jumphi",
+      "storage_bucket": "jumphi.appspot.com"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:368976362820:android:02d724c62be685c353eb11",
+          "android_client_info": {
+            "package_name": "com.jumphi.application"
+          }
+        },
+        "oauth_client": [
+          {
+            "client_id": "368976362820-9s2f0l08g345td7rjigjccvqaof0vcn7.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.application",
+              "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+            }
+          },
+          {
+            "client_id": "368976362820-aojtbif6rjgahs5q54r4kar5k5lcqh59.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.application",
+              "certificate_hash": "06a73987b7f1522320a3674ee8cb01bcd84472d1"
+            }
+          },
+          {
+            "client_id": "368976362820-vd1bceuarkjh9pctbpjgn8s87baq9htk.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.application",
+              "certificate_hash": "d9f5334f35b7eaf43858b5a6ae2581d7e7d30031"
+            }
+          },
+          {
+            "client_id": "368976362820-kvsodbmmfh4v213j1ppkkjbo7uuu34o8.apps.googleusercontent.com",
+            "client_type": 3
+          }
+        ],
+        "api_key": [
+          {
+            "current_key": "AIzaSyCC6S4slkZ2CLiPSYryoM3oknQpxq7GX5g"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": [
+              {
+                "client_id": "368976362820-aa0vjru9r3s1a5fsa3a22saqu59heb38.apps.googleusercontent.com",
+                "client_type": 3
+              },
+              {
+                "client_id": "368976362820-f7ckv6204idk2bo4ogtatu267v50h941.apps.googleusercontent.com",
+                "client_type": 2,
+                "ios_info": {
+                  "bundle_id": "com.Meisshi.JumpHi"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:368976362820:android:b9d2a24fa777dd0e53eb11",
+          "android_client_info": {
+            "package_name": "com.jumphi.jumphiapp"
+          }
+        },
+        "oauth_client": [
+          {
+            "client_id": "368976362820-2niughr1m8bkksbgc56dhmadmah720k1.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.jumphiapp",
+              "certificate_hash": "2cba51bfcb1371092f87484812027796d8472ad6"
+            }
+          },
+          {
+            "client_id": "368976362820-5kg2hrfmouqvpjjoe97rumf0f18mhft4.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.jumphiapp",
+              "certificate_hash": "06a73987b7f1522320a3674ee8cb01bcd84472d1"
+            }
+          },
+          {
+            "client_id": "368976362820-nmlr055qf6l4tgqtac7kp89mu90e8ie0.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphi.jumphiapp",
+              "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+            }
+          },
+          {
+            "client_id": "368976362820-kvsodbmmfh4v213j1ppkkjbo7uuu34o8.apps.googleusercontent.com",
+            "client_type": 3
+          }
+        ],
+        "api_key": [
+          {
+            "current_key": "AIzaSyCC6S4slkZ2CLiPSYryoM3oknQpxq7GX5g"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": [
+              {
+                "client_id": "368976362820-aa0vjru9r3s1a5fsa3a22saqu59heb38.apps.googleusercontent.com",
+                "client_type": 3
+              },
+              {
+                "client_id": "368976362820-f7ckv6204idk2bo4ogtatu267v50h941.apps.googleusercontent.com",
+                "client_type": 2,
+                "ios_info": {
+                  "bundle_id": "com.Meisshi.JumpHi"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:368976362820:android:5eaa7de65b402c5b53eb11",
+          "android_client_info": {
+            "package_name": "com.jumphiapp.application"
+          }
+        },
+        "oauth_client": [
+          {
+            "client_id": "368976362820-5qn32gc5h7r9lbkd7c26gcbfih6ng4e9.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphiapp.application",
+              "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+            }
+          },
+          {
+            "client_id": "368976362820-lv4huh17pa991a5ctdjd0mb86fbdnlh4.apps.googleusercontent.com",
+            "client_type": 1,
+            "android_info": {
+              "package_name": "com.jumphiapp.application",
+              "certificate_hash": "06a73987b7f1522320a3674ee8cb01bcd84472d1"
+            }
+          },
+          {
+            "client_id": "368976362820-kvsodbmmfh4v213j1ppkkjbo7uuu34o8.apps.googleusercontent.com",
+            "client_type": 3
+          }
+        ],
+        "api_key": [
+          {
+            "current_key": "AIzaSyCC6S4slkZ2CLiPSYryoM3oknQpxq7GX5g"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": [
+              {
+                "client_id": "368976362820-aa0vjru9r3s1a5fsa3a22saqu59heb38.apps.googleusercontent.com",
+                "client_type": 3
+              },
+              {
+                "client_id": "368976362820-f7ckv6204idk2bo4ogtatu267v50h941.apps.googleusercontent.com",
+                "client_type": 2,
+                "ios_info": {
+                  "bundle_id": "com.Meisshi.JumpHi"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }

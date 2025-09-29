@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>368976362820-f7ckv6204idk2bo4ogtatu267v50h941.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.368976362820-f7ckv6204idk2bo4ogtatu267v50h941</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>368976362820-2niughr1m8bkksbgc56dhmadmah720k1.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCDtfs61XahPr22RS_si2Pmh_8_9rVZOwo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>368976362820</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.Meisshi.JumpHi</string>
+	<key>PROJECT_ID</key>
+	<string>jumphi</string>
+	<key>STORAGE_BUCKET</key>
+	<string>jumphi.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:368976362820:ios:17192b3aa755b7cb53eb11</string>
+	<key>DATABASE_URL</key>
+	<string>https://jumphi-default-rtdb.firebaseio.com</string>
+	<key>ADMOB_APP_ID</key>
+	<string>ca-app-pub-8209661505133688~9442375902</string>
+</dict>
+</plist>
